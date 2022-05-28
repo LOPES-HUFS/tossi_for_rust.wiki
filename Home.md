@@ -16,7 +16,7 @@ assert_eq!(result, split_phonemes(temp));
 
 - https://github.com/what-studio/tossi
 - [리아트리스의 마법궁전: Unicode 완성형 - 조합형 변환과 Unicord 한글 조합형의 표현형](https://www.elfarchive.org/2018/01/unicode-hangul.html)
-- [한국에서의 조사](https://namu.wiki/w/한국어의%20조사#s-3
+- [한국에서의 조사](https://namu.wiki/w/한국어의%20조사#s-3)
 
 ## 한글 관련 링크
 
