@@ -1,5 +1,15 @@
 Welcome to the tossi_for_rust wiki!
 
+## 기본적인 글자 처리 원칙
+
+본 프로젝트에서는 기본적으로 초성, 중성, 종성이 모두 있다고 가정하겠습니다. 다시 말해 한글 한 글자를 3개의 [자모](https://ko.wiktionary.org/wiki/부록:한글_자모)로 처리한다고 생각하시면 됩니다. 예를 들어 '투'라는 글자를 분리하여 처리하는 경우 아래와 같이 종성에 빈칸, ` `을 넣어 처리합니다.
+이렇게 처리하는 이유는 rust 언어는 `None` 값이 없기 때문입니다.
+
+```rust
+let temp = '투';
+let result = ['ㅌ', 'ㅜ', ' '];
+assert_eq!(result, split_phonemes(temp));
+```
 ## 관련 링크
 
 - https://github.com/what-studio/tossi
