@@ -12,6 +12,11 @@ let temp = '투';
 let result = ['ㅌ', 'ㅜ', ' '];
 assert_eq!(result, split_phonemes(temp));
 ```
+
+## 이곳에서 적용된 법칙들
+
+- ['~ 로 / ~ 으로'](https://github.com/LOPES-HUFS/tossi_for_rust/wiki/'~-로---~-으로'에-대하여)
+
 ## 관련 링크
 
 - https://github.com/what-studio/tossi
