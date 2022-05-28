@@ -26,4 +26,5 @@ assert_eq!(result, split_phonemes(temp));
 
 ## 한글 관련 링크
 
-https://d2.naver.com/helloworld/19187
+- [한국어 어문 규범 해설](https://kornorms.korean.go.kr/m/m_regltn.do#a)
+- https://d2.naver.com/helloworld/19187
