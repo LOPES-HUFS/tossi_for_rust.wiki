@@ -15,7 +15,8 @@ assert_eq!(result, split_phonemes(temp));
 
 ## 이곳에서 적용된 법칙들
 
-- ['~ 로 / ~ 으로'](https://github.com/LOPES-HUFS/tossi_for_rust/wiki/'~-로---~-으로'에-대하여)
+- ['~로 / ~으로'](https://github.com/LOPES-HUFS/tossi_for_rust/wiki/'~-로---~-으로'에-대하여)
+- ['~는 / ~은'](https://github.com/LOPES-HUFS/tossi_for_rust/wiki/'~은---~는'에-대하여)
 
 ## 관련 링크
 
