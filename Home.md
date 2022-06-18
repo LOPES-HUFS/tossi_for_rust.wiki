@@ -17,7 +17,7 @@ assert_eq!(result, split_phonemes(temp));
 
 - ['~로 / ~으로'](https://github.com/LOPES-HUFS/tossi_for_rust/wiki/'~-로---~-으로'에-대하여)
 - ['~는 / ~은'](https://github.com/LOPES-HUFS/tossi_for_rust/wiki/'~은---~는'에-대하여)
-- ['~이 / ~가']
+- '~이 / ~가'
 - ['~다 / ~이다'](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&qna_seq=190460)
 
 ## 관련 링크
