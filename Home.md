@@ -20,6 +20,12 @@ assert_eq!(result, split_phonemes(temp));
 - '~이 / ~가'
 - ['~다 / ~이다'](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&qna_seq=190460)
 
+## 숫자 읽기에 대하여
+
+숫자를 읽는 방법이 2가지가 있다. 한국어도 2가지가 있는데 현재 하나만 구현했다. 아래 링크를 참고하자.
+ 
+- [서수와 기수 / 단위의 수 표현방법 | 국립국어원](https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=12779)
+
 ## 관련 링크
 
 - https://github.com/what-studio/tossi
